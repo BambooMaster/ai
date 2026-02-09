@@ -460,6 +460,8 @@ export const items = [
 	'フィルムコンデンサ',
 	'ベニテングタケ',
 	'RTX 4090',
+	'RTX 5090',
+	'Core Ultra 9',
 ];
 
 export const and = [
